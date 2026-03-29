@@ -1,0 +1,165 @@
+/* WariFlow Ultimate Premium UI */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary-color: #34d399; /* Vibrant Green */
+    --primary-glow: rgba(52, 211, 153, 0.4);
+    --bg-dark: #111827;
+    --card-dark: #1f2937;
+    --input-bg: #374151;
+}
+
+body {
+    font-family: 'Outfit', sans-serif !important;
+    letter-spacing: -0.01em;
+}
+
+/* AUTH PAGES: REDESIGN */
+.fi-simple-layout {
+    background: var(--bg-dark) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 100vh !important;
+    padding: 0 !important;
+}
+
+/* Hide default Filament auth card shadow/bg */
+.fi-simple-main-ctn {
+    background: transparent !important;
+    box-shadow: none !important;
+    max-width: none !important;
+    width: 100% !important;
+    height: 100vh !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-direction: row !important;
+}
+
+/* Left Section: Form & Decorations */
+.premium-auth-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.premium-auth-form-side {
+    flex: 1;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem;
+    position: relative;
+    z-index: 10;
+}
+
+/* The three large rounded strips */
+.auth-decor-strips {
+    position: absolute;
+    left: -100px;
+    top: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: -1;
+    transform: rotate(-5deg);
+}
+
+.strip {
+    width: 400px;
+    height: 140px;
+    border-radius: 999px;
+    opacity: 0.8;
+}
+
+.strip-green { background: #34d399; }
+.strip-blue  { background: #3b82f6; }
+.strip-navy  { background: #1e3a8a; }
+
+/* Right Section: Image */
+.premium-auth-image-side {
+    flex: 1;
+    background: url('/images/auth-bg.png') no-repeat center center;
+    background-size: cover;
+    display: none;
+}
+
+@media (min-width: 1024px) {
+    .premium-auth-image-side { display: block; }
+}
+
+/* Form Scaling & Inputs */
+.fi-simple-main {
+    max-width: 440px !important;
+    margin: 0 !important;
+    background: transparent !important;
+}
+
+.fi-simple-header {
+    margin-bottom: 2rem !important;
+}
+
+.fi-simple-header-heading {
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+    color: #fff !important;
+}
+
+.fi-simple-header-subheading {
+    color: #9ca3af !important;
+    font-size: 0.9rem !important;
+}
+
+/* Premium Inputs */
+.fi-input {
+    background: var(--input-bg) !important;
+    border: 1px solid #4b5563 !important;
+    border-radius: 0.75rem !important;
+    color: #fff !important;
+    padding: 0.75rem 1rem !important;
+    font-size: 0.9rem !important;
+}
+
+.fi-input:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 2px var(--primary-glow) !important;
+}
+
+/* Buttons */
+.fi-btn-color-primary {
+    background: var(--primary-color) !important;
+    color: #000 !important;
+    font-weight: 700 !important;
+    border-radius: 0.75rem !important;
+    padding: 0.75rem !important;
+    font-size: 1rem !important;
+    text-transform: none !important;
+    box-shadow: 0 4px 15px var(--primary-glow) !important;
+    transition: all 0.3s ease !important;
+}
+
+.fi-btn-color-primary:hover {
+    transform: scale(1.02) !important;
+    box-shadow: 0 6px 20px var(--primary-glow) !important;
+}
+
+/* Links */
+.fi-link {
+    color: var(--primary-color) !important;
+    font-weight: 600 !important;
+    font-size: 0.85rem !important;
+}
+
+/* APP UI POLISH */
+.fi-sidebar {
+    background: #000 !important;
+    border-right: 1px solid #1f2937 !important;
+}
+
+.dark .fi-section, .dark .fi-card {
+    background: #1f2937 !important;
+    border: 1px solid #374151 !important;
+}
